@@ -1,1 +1,0 @@
-(()=>{const t=performance.getEntriesByType("navigation")[0];(!t||"navigate"===t.type)&&!location.hash&&document.getElementById("poem")?.scrollIntoView({behavior:"instant",block:"start"})})();
